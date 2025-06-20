@@ -40,3 +40,7 @@ app.mount("/", StaticFiles(directory=frontend_path, html=True), name="static")
 @app.get("/")
 def read_index():
     return FileResponse(os.path.join(frontend_path, "index.html"))
+
+@app.get("/")
+def hello():
+    return {"message": "Hello from Render!"}
