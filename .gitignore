@@ -1,0 +1,6 @@
+.DS_Store
+.vscode
+data/*
+!data/.gitkeep
+optuna_studies/
+catboost_info/
